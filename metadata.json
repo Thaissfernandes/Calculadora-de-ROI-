@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de ROI e Trade Marketing",
+  "description": "Sistema de análise de vendas e trade marketing para cálculo de ROI, crescimento %, investimento total, venda incremental em R$, margem incremental % e variação de mix de clientes com integração Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
